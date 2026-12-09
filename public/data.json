@@ -1,0 +1,155 @@
+
+
+
+[
+  {
+    "id": 1,
+    "name": "React",
+    "category": "Frontend",
+    "description": "A JavaScript library for building user interfaces with reusable components.",
+    "icon": "<svg viewBox='-11.5 -10.23174 23 20.46348' fill='#61DAFB' width='100%' height='100%'><circle cx='0' cy='0' r='2.05' /><g stroke='#61DAFB' stroke-width='1' fill='none'><ellipse rx='11' ry='4.2' /><ellipse rx='11' ry='4.2' transform='rotate(60)' /><ellipse rx='11' ry='4.2' transform='rotate(120)' /></g></svg>",
+    "rating": 4.9,
+    "difficulty": "Beginner-Friendly",
+    "badge": "Popular"
+  },
+  {
+    "id": 2,
+    "name": "Vue.js",
+    "category": "Frontend",
+    "description": "A progressive framework for building approachable, performant user interfaces.",
+    "icon": "<svg viewBox='0 0 256 221' fill='#41B883' width='100%' height='100%'><path d='M204.8 0H256L128 220.8 0 0h97.92L128 51.2 157.44 0h47.36z' /><path d='M0 0l128 220.8L256 0h-51.2L128 132.48 50.56 0H0z' fill='#34495E' /></svg>",
+    "rating": 4.8,
+    "difficulty": "Beginner-Friendly",
+    "badge": "Easy to Learn"
+  },
+  {
+    "id": 3,
+    "name": "Angular",
+    "category": "Frontend",
+    "description": "A TypeScript-based framework for building scalable enterprise web applications.",
+    "icon": "<svg viewBox='0 0 250 250' fill='#DD0031' width='100%' height='100%'><path d='M125 30L31.9 63.2l14.2 123.1L125 230l78.9-43.7 14.2-123.1z' /><path d='M125 30v200l78.9-43.7 14.2-123.1z' fill='#C3002F' /><path d='M125 52.5L61.8 194.2h20.7l12.7-32.3h59.6l12.7 32.3h20.7zm1.3 27.1l22.4 55.8H103.9z' fill='#FFF' /></svg>",
+    "rating": 4.6,
+    "difficulty": "Advanced",
+    "badge": "Enterprise"
+  },
+  {
+    "id": 4,
+    "name": "Node.js",
+    "category": "Backend",
+    "description": "A JavaScript runtime built on Chrome's V8 engine for server-side development.",
+    "icon": "<svg viewBox='0 0 256 256' fill='#339933' width='100%' height='100%'><path d='M128 0L32 55.4v111L128 222l96-55.4V55.4z' /><path d='M128 44l64 36.9v73.8l-64 36.9-64-36.9V80.9z' fill='#FFF' /></svg>",
+    "rating": 4.8,
+    "difficulty": "Intermediate",
+    "badge": "Fast"
+  },
+  {
+    "id": 5,
+    "name": "Python",
+    "category": "Language",
+    "description": "A versatile, high-level programming language known for readability and broad ecosystem.",
+    "icon": "<svg viewBox='0 0 256 256' width='100%' height='100%'><path fill='#3776AB' d='M127.9 0C63.4 0 67.1 27.8 67.1 27.8l.1 28.9h62v8.7H41.7S0 61.5 0 127.1c0 65.6 36.4 63.3 36.4 63.3h21.7v-30.5s-1.2-36.4 35.8-36.4h61.9s34.7.6 34.7-33.5V43.1S195.7 0 127.9 0zm-34.2 18.3a10.2 10.2 0 110 20.4 10.2 10.2 0 010-20.4z' /><path fill='#FFD43B' d='M128.1 256c64.5 0 60.8-27.8 60.8-27.8l-.1-28.9h-62v-8.7h87.5s41.7 3.9 41.7-61.7c0-65.6-36.4-63.3-36.4-63.3h-21.7v30.5s1.2 36.4-35.8 36.4H99.7s-34.7-.6-34.7 33.5v51.8S60.3 256 128.1 256zm34.2-18.3a10.2 10.2 0 110-20.4 10.2 10.2 0 010 20.4z' /></svg>",
+    "rating": 4.9,
+    "difficulty": "Beginner-Friendly",
+    "badge": "Essential"
+  },
+  {
+    "id": 6,
+    "name": "TypeScript",
+    "category": "Language",
+    "description": "A typed superset of JavaScript that compiles to plain JavaScript for safer code.",
+    "icon": "<svg viewBox='0 0 256 256' fill='#3178C6' width='100%' height='100%'><path d='M0 0h256v256H0z' /><path fill='#FFF' d='M140 128v64h24v-64h-24zm-32 32h24v-24h-24v24z' /></svg>",
+    "rating": 4.8,
+    "difficulty": "Intermediate",
+    "badge": "Type-Safe"
+  },
+  {
+    "id": 7,
+    "name": "PostgreSQL",
+    "category": "Database",
+    "description": "A powerful, open-source object-relational database with advanced features.",
+    "icon": "<svg viewBox='0 0 256 256' fill='#336791' width='100%' height='100%'><path d='M128 24C64.2 24 16 57.6 16 108c0 28.3 14.6 52.7 38.6 69.2L41 231l43.9-26.4c13.6 4.2 28.2 6.4 43.1 6.4 63.8 0 112-33.6 112-84 0-50.4-48.2-84-112-84z'/></svg>",
+    "rating": 4.8,
+    "difficulty": "Intermediate",
+    "badge": "Reliable"
+  },
+  {
+    "id": 8,
+    "name": "MongoDB",
+    "category": "Database",
+    "description": "A document-oriented NoSQL database designed for flexibility and scalability.",
+    "icon": "<svg viewBox='0 0 256 256' fill='#47A248' width='100%' height='100%'><path d='M128 0s-56 64-56 128c0 55 32 105 56 128 24-23 56-73 56-128 0-64-56-128-56-128zm0 224c-16-20-32-56-32-96 0-44 16-72 32-88 16 16 32 44 32 88 0 40-16 76-32 96z'/></svg>",
+    "rating": 4.7,
+    "difficulty": "Intermediate",
+    "badge": "Flexible"
+  },
+  {
+    "id": 9,
+    "name": "Docker",
+    "category": "DevOps",
+    "description": "A platform for building, shipping, and running applications in containers.",
+    "icon": "<svg viewBox='0 0 256 256' fill='#2496ED' width='100%' height='100%'><path d='M237 110s-10-6-25-3c-2-14-12-22-12-22s-13 15-7 33c-12 2-20 8-20 8s12 17 35 11c2-4 4-8 5-13 12-3 24-14 24-14zM162 76h-24v24h24V76zm-30 0H108v24h24V76zm-30 0H78v24h24V76zm-30 0H48v24h24V76zm90 30h-24v24h24V106zm-30 0H108v24h24V106zm-30 0H78v24h24V106zm-30 0H48v24h24V106zm90 30h-24v24h24V136zm-30 0H108v24h24V136zm-30 0H78v24h24V136zm-30 0H48v24h24V136z'/></svg>",
+    "rating": 4.9,
+    "difficulty": "Intermediate",
+    "badge": "Containers"
+  },
+  {
+    "id": 10,
+    "name": "Tailwind CSS",
+    "category": "Styling",
+    "description": "A utility-first CSS framework for rapidly building custom user interfaces.",
+    "icon": "<svg viewBox='0 0 256 256' fill='#06B6D4' width='100%' height='100%'><path d='M128 48C82.4 48 58.7 72 55.3 96c7.7-9 18.7-13.5 33-13.5 21.5 0 33 12.8 43.7 27.2 14.3 19.2 31 41.3 64.3 41.3 45.6 0 69.3-24 72.7-48-7.7 9-18.7 13.5-33 13.5-21.5 0-33-12.8-43.7-27.2C178.6 70 162 48 128 48zm-64 96C18.4 144-5.3 168-8.7 192c7.7-9 18.7-13.5 33-13.5 21.5 0 33 12.8 43.7 27.2 14.3 19.2 31 41.3 64.3 41.3 45.6 0 69.3-24 72.7-48-7.7 9-18.7 13.5-33 13.5-21.5 0-33-12.8-43.7-27.2C114.6 166 98 144 64 144z' transform='translate(64, -16) scale(0.8)'/></svg>",
+    "rating": 4.8,
+    "difficulty": "Beginner-Friendly",
+    "badge": "Utility-First"
+  },
+  {
+    "id": 11,
+    "name": "Git",
+    "category": "Tools",
+    "description": "A distributed version control system for tracking changes in source code.",
+    "icon": "<svg viewBox='0 0 256 256' fill='#F05032' width='100%' height='100%'><path d='M251.1 116.5L139.5 4.9a16.7 16.7 0 00-23.6 0l-23.2 23.2 29.8 29.8c9.7-3.3 21.8-.3 28.8 6.7 7.1 7.1 10.1 19.1 6.7 28.8l28.7 28.7c9.7-3.3 21.8-.3 28.8 6.7 9.3 9.3 9.3 24.5 0 33.8s-24.5 9.3-33.8 0c-7.4-7.4-10.2-18.5-7.1-28.5l-26.7-26.7v70.8c2.6 1.3 5.1 3.1 7.3 5.3 9.3 9.3 9.3 24.5 0 33.8s-24.5 9.3-33.8 0c-9.3-9.3-9.3-24.5 0-33.8 2.6-2.6 5.6-4.6 8.8-5.9v-71.5c-3.2-1.3-6.2-3.3-8.8-5.9-7.5-7.5-10.3-18.8-7-28.8L83.9 37.9 4.9 116.9a16.7 16.7 0 000 23.6l111.6 111.6a16.7 16.7 0 0023.6 0l111-111a16.7 16.7 0 000-23.6z'/></svg>",
+    "rating": 4.9,
+    "difficulty": "Beginner-Friendly",
+    "badge": "Essential"
+  },
+  {
+    "id": 12,
+    "name": "Redis",
+    "category": "Database",
+    "description": "An in-memory data store used as a cache, message broker, and database.",
+    "icon": "<svg viewBox='0 0 256 256' fill='#DC382D' width='100%' height='100%'><path d='M219.8 164.8L128 210l-91.8-45.2L128 120l91.8 44.8zM219.8 121L128 166.2 36.2 121 128 76l91.8 45zM219.8 77.2L128 122.4 36.2 77.2 128 32l91.8 45.2z'/></svg>",
+    "rating": 4.8,
+    "difficulty": "Intermediate",
+    "badge": "In-Memory"
+  },
+  {
+    "id": 13,
+    "name": "Django",
+    "category": "Backend",
+    "description": "A high-level Python web framework that encourages rapid development.",
+    "icon": "<svg viewBox='0 0 256 256' fill='#092E20' width='100%' height='100%'><path d='M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zm32 192h-32v-64h32v64zm0-96h-32V64h32v32z'/></svg>",
+    "rating": 4.7,
+    "difficulty": "Intermediate",
+    "badge": "Batteries-Included"
+  },
+  {
+    "id": 14,
+    "name": "Express",
+    "category": "Backend",
+    "description": "A minimal and flexible Node.js web application framework for APIs and apps.",
+    "icon": "<svg viewBox='0 0 256 256' fill='black' width='100%' height='100%'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-size='100' font-weight='bold'>ex</text></svg>",
+    "rating": 4.6,
+    "difficulty": "Beginner-Friendly",
+    "badge": "Minimal"
+  },
+  {
+    "id": 15,
+    "name": "Kubernetes",
+    "category": "DevOps",
+    "description": "An open-source system for automating deployment, scaling, and management of containers.",
+    "icon": "<svg viewBox='0 0 256 256' fill='#326CE5' width='100%' height='100%'><path d='M128 16L23.7 76.3l-25 113 86.9 76.5 85-37.3 31.6-111.5z' /><path d='M128 48l64 36v72l-64 36-64-36V84z' fill='#FFF'/></svg>",
+    "rating": 4.7,
+    "difficulty": "Advanced",
+    "badge": "Orchestration"
+  }
+]
