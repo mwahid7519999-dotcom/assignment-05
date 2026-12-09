@@ -27,12 +27,13 @@ function App() {
      }
      const handleClearAll = ()=>{
 
-
-      if(!stored.length){
-        return setStored([])
+         setStored([])
         
-      }
+      
      }
+     const handleRemove = (id) =>
+  setStored(prev => prev.filter(t => t.id !== id));   // ← takes id
+
   
 
   
@@ -58,7 +59,7 @@ function App() {
         </Suspense>
         
 
-        <Sidebar tech={stored}></Sidebar>
+        <Sidebar tech={stored} handleClearAll={handleClearAll} onRemove={handleRemove}></Sidebar>
       
 
     </div>
