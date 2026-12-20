@@ -45,7 +45,7 @@ const TechCard = ({ tech, handleStored, isSelected }) => {
       </div>
 
       {/* Button */}
-      <button className="w-full bg-[#1e293b] hover:bg-[#0f172a] text-white font-medium py-3 rounded-xl transition-colors duration-200" onClick={() => handleStored(tech)}>
+      <button className="w-full bg-[#1e293b] hover:bg-[#0f172a] text-white font-medium py-3 rounded-xl transition-colors duration-200" onClick={() => handleStored(tech)} disabled={isSelected}>
         {isSelected ? 'Remove from Stack' : 'Add to Stack'}
       </button>
     </div>
