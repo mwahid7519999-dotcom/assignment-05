@@ -1,77 +1,40 @@
+"use client";
 
-import { Suspense, useState } from 'react'
-import './App.css'
-import TechList from './components/TechList'
-import toast from 'react-hot-toast';
-import Navbar from './components/Navbar';
-import Hero from './components/hero';
-import Sidebar from './components/Sidebar'
-import tech from './components/TechList'
-import Footer from './components/Footer';
+import { useState } from "react";
+import Sidebar from "@/components/Sidebar";
+import TechList from "@/components/TechList";
+import technologies from "@/data/technologies";
 
+export default function Home() {
+  const [tech, setTech] = useState([]);
 
-const techDataPromise = async ()=>{
-  const res = await fetch('/data.json');
-  const data = await res.json();
-  return data;
+  const handleSelect = (item) => {
+    // duplicate prevent
+    if (tech.some((t) => t.id === item.id)) return;
+    setTech((prev) => [...prev, item]);
+  };
 
+  const handleRemove = (id) => {
+    setTech((prev) => prev.filter((t) => t.id !== id));
+  };
 
-}
-function App() {
-  const [stored,setStored]=useState([]);
-  console.log(stored)
-
-   const handleStored = (tech)=>{
-    setStored([...stored,tech])
-
-     }
-     const handleClearAll = ()=>{
-
-         setStored([])
-        
-      
-     }
-     const handleRemove = (id) =>
-  setStored(prev => prev.filter(t => t.id !== id));   // ← takes id
-
-  
-
-  
- 
-  
+  const handleClearAll = () => setTech([]);
 
   return (
-    <>
-     {/* <Navbar></Navbar>
-     <Hero></Hero> */}
+    <div className="flex">
+      <main className="flex-grow p-8">
+        <TechList
+          technologies={technologies}
+          selectedTech={tech}
+          onSelect={handleSelect}
+        />
+      </main>
 
-
-<main>
-
-  <section className='container mx-auto p-8 my-10'>
-
-    <div className=' grid grid-cols-4 gap-8'>
-
-
-
-        <Suspense fallback={<p>loading....</p>}>
-        <TechList handleStored ={handleStored} techDataPromise = {techDataPromise()}></TechList>
-        </Suspense>
-        
-
-        <Sidebar tech={stored} handleClearAll={handleClearAll} onRemove={handleRemove}></Sidebar>
-      
-
+      <Sidebar
+        tech={tech}
+        onRemove={handleRemove}
+        handleClearAll={handleClearAll}
+      />
     </div>
-  </section>
-</main>
-
-
-        
-      <Footer/>
-       
-    </>
-  )
+  );
 }
-
-export default App
