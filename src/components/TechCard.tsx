@@ -9,8 +9,6 @@ import Sidebar from './Sidebar';
 const TechCard = ({ tech, handleStored, isSelected }) => {
     const { name, category, description, rating } = tech;
 
-    
-
     return (
        <div className="w-full max-w-sm bg-[#f8f9fa] rounded-3xl p-8 flex flex-col items-center text-center shadow-sm border border-gray-100">
       
@@ -45,13 +43,19 @@ const TechCard = ({ tech, handleStored, isSelected }) => {
       </div>
 
       {/* Button */}
-      <button className="w-full bg-[#1e293b] hover:bg-[#0f172a] text-white font-medium py-3 rounded-xl transition-colors duration-200" onClick={() => handleStored(tech)} disabled={isSelected}>
-        {isSelected ? 'Remove from Stack' : 'Add to Stack'}
+      <button
+        className={`w-full font-medium py-3 rounded-xl transition-colors duration-200 ${
+          isSelected
+            ? "bg-gray-300 text-gray-500 cursor-not-allowed"
+            : "bg-[#1e293b] hover:bg-[#0f172a] text-white"
+        }`}
+        onClick={() => handleStored(tech)}
+        disabled={isSelected}
+      >
+        {isSelected ? 'Added' : 'Add to Stack'}
       </button>
     </div>
     );
 };
-
-
 
 export default TechCard;
